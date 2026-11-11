@@ -710,7 +710,7 @@ window.PUBLICATIONS_DATA = [
     "bibtex": "@misc{\n\t11584_490630,\n\tauthor = {Brau, Fabio and Pintor, Maura and Cinà, Antonio and Mura, Raffaele and Scionis, Luca and Oneto, Luca and Roli, Fabio and Biggio, Battista},\n\ttitle = {TransferBench: benchmarking ensemble-based black-box transfer attacks},\n\tyear = {2025},\n\tpublisher = {Neural Information Processing Systems Foundation, Inc. (NeurIPS)},\n\tvolume = {38},\n\tbooktitle = {Advances in Neural Information Processing Systems 38. 39th Conference on Neural Information Processing Systems (NeurIPS 2025)},\n\turl = {TransferBench: Benchmarking Ensemble-based Black-box Transfer Attacks - proceedings.com},\n\tdoi = {10.52202/085713-4665},\n\tisbn = {9798331338275},\t\n\tpages = {154897--154922}\n}",
     "bibtexSource": "ORCID",
     "isPublished": true,
-    "isTopConference": false,
+    "isTopConference": true,
     "isQ1Journal": false,
     "isArxivOnly": false,
     "filterType": "conference"

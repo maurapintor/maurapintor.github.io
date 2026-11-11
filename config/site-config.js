@@ -29,6 +29,7 @@ window.SITE_CONFIG = Object.freeze({
     // Venue substrings that mark a paper as "Top Conference" (case-insensitive).
     topConferenceVenues: [
       "NeurIPS",
+      "Neural Information Processing Systems",
       "ICML",
       "ICLR",
       "AAAI",
