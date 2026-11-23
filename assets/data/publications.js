@@ -1,5 +1,35 @@
 window.PUBLICATIONS_DATA = [
   {
+    "title": "RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors",
+    "authors": [
+      "Eddoubi, Hicham",
+      "Ricker, Jonas",
+      "Cocchi, Federico",
+      "Sotgiu, Angelo",
+      "Pintor, Maura",
+      "Cornia, Marcella",
+      "Baraldi, Lorenzo",
+      "Fischer, Asja",
+      "Biggio, Battista"
+    ],
+    "year": "2027",
+    "venue": "Computer Vision and Image Understanding",
+    "rawType": "journal-article",
+    "effectiveType": "journal-article",
+    "typeLabel": "Journal article",
+    "doi": "10.1016/j.cviu.2026.105002",
+    "arxivId": "",
+    "publicationUrl": "https://doi.org/10.1016/j.cviu.2026.105002",
+    "arxivUrl": "",
+    "bibtex": "@article{eddoubi2027raidabenchmarkdatase,\n  title = {RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors},\n  author = {Eddoubi, Hicham and Ricker, Jonas and Cocchi, Federico and Sotgiu, Angelo and Pintor, Maura and Cornia, Marcella and Baraldi, Lorenzo and Fischer, Asja and Biggio, Battista},\n  year = {2027},\n  journal = {Computer Vision and Image Understanding},\n  volume = {274},\n  pages = {105002},\n  doi = {10.1016/j.cviu.2026.105002},\n  url = {https://doi.org/10.1016/j.cviu.2026.105002}\n}",
+    "bibtexSource": "Reconstructed from metadata",
+    "isPublished": true,
+    "isTopConference": false,
+    "isQ1Journal": false,
+    "isArxivOnly": false,
+    "filterType": "journal"
+  },
+  {
     "title": "ADP: Activation-Driven Neuron Pruning",
     "authors": [
       "Lazzaro, Dario",
@@ -27,36 +57,6 @@ window.PUBLICATIONS_DATA = [
     "isQ1Journal": false,
     "isArxivOnly": false,
     "filterType": "other"
-  },
-  {
-    "title": "RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors",
-    "authors": [
-      "Eddoubi, Hicham",
-      "Ricker, Jonas",
-      "Cocchi, Federico",
-      "Sotgiu, Angelo",
-      "Pintor, Maura",
-      "Cornia, Marcella",
-      "Baraldi, Lorenzo",
-      "Fischer, Asja",
-      "Biggio, Battista"
-    ],
-    "year": "2026",
-    "venue": "Computer Vision and Image Understanding",
-    "rawType": "journal-article",
-    "effectiveType": "journal-article",
-    "typeLabel": "Journal article",
-    "doi": "10.1016/j.cviu.2026.105002",
-    "arxivId": "",
-    "publicationUrl": "https://doi.org/10.1016/j.cviu.2026.105002",
-    "arxivUrl": "",
-    "bibtex": "@article{eddoubi2026raidabenchmarkdatase,\n  title = {RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors},\n  author = {Eddoubi, Hicham and Ricker, Jonas and Cocchi, Federico and Sotgiu, Angelo and Pintor, Maura and Cornia, Marcella and Baraldi, Lorenzo and Fischer, Asja and Biggio, Battista},\n  year = {2026},\n  journal = {Computer Vision and Image Understanding},\n  pages = {105002},\n  doi = {10.1016/j.cviu.2026.105002},\n  url = {https://doi.org/10.1016/j.cviu.2026.105002}\n}",
-    "bibtexSource": "Reconstructed from metadata",
-    "isPublished": true,
-    "isTopConference": false,
-    "isQ1Journal": false,
-    "isArxivOnly": false,
-    "filterType": "journal"
   },
   {
     "title": "Discrete prompt optimization using genetic algorithm for secure Python code generation",
